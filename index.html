@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 15</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 15: Planos para as Férias 🇮🇹<br>(Progetti per le Vacanze)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao e benvenuto/a!</em> Depois de aprendermos a falar sobre o passado, é hora de olharmos para frente. Na aula de hoje, vamos planejar o futuro! O tema são os planos para as férias (<em>le vacanze</em>), um dos assuntos preferidos dos italianos. Para isso, vamos aprender a conjugar e usar o <strong>Futuro Semplice</strong> (Futuro Simples). Com este tempo verbal, você poderá falar sobre seus planos, fazer promessas e previsões. É uma ferramenta essencial para expandir suas conversas e compartilhar seus sonhos e expectativas. <em>Allora, cosa farai quest'estate? Scopriamolo insieme!</em> (Então, o que você fará neste verão? Vamos descobrir juntos!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Férias e Viagens</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Le vacanze / Le ferie</strong> <button class="audio-link" onclick="playAudio('Le vacanze. Le ferie')">🔊</button></td>
+    <td>As férias<br><span class="ipa">/le vaˈkan.tse/, /le ˈfɛ.rje/</span><br><span class="pronuncia-guia">(Le va-CÁN-tse / Le FÉ-rie)</span></td>
+    <td><strong>L'estero</strong> <button class="audio-link" onclick="playAudio('L\'estero')">🔊</button></td>
+    <td>O exterior<br><span class="ipa">/ˈlɛ.ste.ro/</span><br><span class="pronuncia-guia">(LÉS-te-ro)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il viaggio</strong> <button class="audio-link" onclick="playAudio('Il viaggio')">🔊</button></td>
+    <td>A viagem<br><span class="ipa">/il ˈvjad.dʒo/</span><br><span class="pronuncia-guia">(Il VIÁ-djo)</span></td>
+    <td><strong>La spiaggia</strong> <button class="audio-link" onclick="playAudio('La spiaggia')">🔊</button></td>
+    <td>A praia<br><span class="ipa">/la ˈspjad.dʒa/</span><br><span class="pronuncia-guia">(La SPIÁ-dja)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La destinazione</strong> <button class="audio-link" onclick="playAudio('La destinazione')">🔊</button></td>
+    <td>O destino<br><span class="ipa">/la de.sti.natˈtsjo.ne/</span><br><span class="pronuncia-guia">(La des-ti-na-TSIÔ-ne)</span></td>
+    <td><strong>Il mare</strong> <button class="audio-link" onclick="playAudio('Il mare')">🔊</button></td>
+    <td>O mar<br><span class="ipa">/il ˈma.re/</span><br><span class="pronuncia-guia">(Il MÁ-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Prenotare</strong> <button class="audio-link" onclick="playAudio('Prenotare')">🔊</button></td>
+    <td>Reservar<br><span class="ipa">/pre.noˈta.re/</span><br><span class="pronuncia-guia">(Pre-no-TÁ-re)</span></td>
+    <td><strong>La montagna</strong> <button class="audio-link" onclick="playAudio('La montagna')">🔊</button></td>
+    <td>A montanha<br><span class="ipa">/la monˈtaɲ.ɲa/</span><br><span class="pronuncia-guia">(La mon-TÁ-nha)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il volo</strong> <button class="audio-link" onclick="playAudio('Il volo')">🔊</button></td>
+    <td>O voo<br><span class="ipa">/il ˈvo.lo/</span><br><span class="pronuncia-guia">(Il VÔ-lo)</span></td>
+    <td><strong>La città d'arte</strong> <button class="audio-link" onclick="playAudio('La città d\'arte')">🔊</button></td>
+    <td>A cidade histórica<br><span class="ipa">/la tʃitˈta ˈdar.te/</span><br><span class="pronuncia-guia">(La tchi-TÁ DÁR-te)</span></td>
+  </tr>
+   <tr>
+    <td><strong>L'albergo</strong> <button class="audio-link" onclick="playAudio('L\'albergo')">🔊</button></td>
+    <td>O hotel<br><span class="ipa">/lalˈbɛr.ɡo/</span><br><span class="pronuncia-guia">(Lal-BÉR-go)</span></td>
+    <td><strong>Visitare</strong> <button class="audio-link" onclick="playAudio('Visitare')">🔊</button></td>
+    <td>Visitar<br><span class="ipa">/vi.ziˈta.re/</span><br><span class="pronuncia-guia">(Vi-zi-TÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La valigia</strong> <button class="audio-link" onclick="playAudio('La valigia')">🔊</button></td>
+    <td>A mala<br><span class="ipa">/la vaˈli.dʒa/</span><br><span class="pronuncia-guia">(La va-LÍ-dja)</span></td>
+    <td><strong>Rilassarsi</strong> <button class="audio-link" onclick="playAudio('Rilassarsi')">🔊</button></td>
+    <td>Relaxar<br><span class="ipa">/ri.lasˈsar.si/</span><br><span class="pronuncia-guia">(Ri-las-SÁR-si)</span></td>
+  </tr>
+   <tr>
+    <td><strong>L'estate</strong> <button class="audio-link" onclick="playAudio('L\'estate')">🔊</button></td>
+    <td>O verão<br><span class="ipa">/leˈsta.te/</span><br><span class="pronuncia-guia">(Les-TÁ-te)</span></td>
+    <td><strong>Divertirsi</strong> <button class="audio-link" onclick="playAudio('Divertirsi')">🔊</button></td>
+    <td>Divertir-se<br><span class="ipa">/di.verˈtir.si/</span><br><span class="pronuncia-guia">(Di-ver-TÍR-si)</span></td>
+  </tr>
+    <tr>
+    <td><strong>L'inverno</strong> <button class="audio-link" onclick="playAudio('L\'inverno')">🔊</button></td>
+    <td>O inverno<br><span class="ipa">/linˈvɛr.no/</span><br><span class="pronuncia-guia">(Lin-VÉR-no)</span></td>
+    <td><strong>Sperare</strong> <button class="audio-link" onclick="playAudio('Sperare')">🔊</button></td>
+    <td>Esperar (ter esperança)<br><span class="ipa">/speˈra.re/</span><br><span class="pronuncia-guia">(Spe-RÁ-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il progetto / Il piano</strong> <button class="audio-link" onclick="playAudio('Il progetto. Il piano')">🔊</button></td>
+    <td>O projeto / O plano<br><span class="ipa">/il proˈdʒɛt.to/</span><br><span class="pronuncia-guia">(Il pro-DJÉT-to)</span></td>
+    <td><strong>Organizzare</strong> <button class="audio-link" onclick="playAudio('Organizzare')">🔊</button></td>
+    <td>Organizar<br><span class="ipa">/or.ɡa.nidˈdza.re/</span><br><span class="pronuncia-guia">(Or-ga-ni-DZÁ-re)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 O Futuro Semplice: Como Formar?</h4>
+  <p>O futuro simples em italiano é usado para falar de ações futuras, planos, previsões e promessas. Para verbos regulares, a formação é bastante sistemática. Remove-se a terminação do infinitivo (-are, -ere, -ire) e adiciona-se as desinências do futuro.</p>
+  <p><strong>Atenção à regra principal:</strong> Para os verbos em <strong>-ARE</strong>, a vogal <strong>'a'</strong> muda para <strong>'e'</strong> na raiz do futuro.</p>
+  
+  <h4>Desinências do Futuro</h4>
+  <table>
+      <tr><th>Pessoa</th><th>Desinência</th><th>Exemplo: PARLARE (-are)</th><th>Exemplo: PRENDERE (-ere)</th><th>Exemplo: DORMIRE (-ire)</th></tr>
+      <tr><td>Io</td><td><strong>-ò</strong></td><td>parler<strong>ò</strong></td><td>prender<strong>ò</strong></td><td>dormir<strong>ò</strong></td></tr>
+      <tr><td>Tu</td><td><strong>-ai</strong></td><td>parler<strong>ai</strong></td><td>prender<strong>ai</strong></td><td>dormir<strong>ai</strong></td></tr>
+      <tr><td>Lui/Lei</td><td><strong>-à</strong></td><td>parler<strong>à</strong></td><td>prender<strong>à</strong></td><td>dormir<strong>à</strong></td></tr>
+      <tr><td>Noi</td><td><strong>-emo</strong></td><td>parler<strong>emo</strong></td><td>prender<strong>emo</strong></td><td>dormir<strong>emo</strong></td></tr>
+      <tr><td>Voi</td><td><strong>-ete</strong></td><td>parler<strong>ete</strong></td><td>prender<strong>ete</strong></td><td>dormir<strong>ete</strong></td></tr>
+      <tr><td>Loro</td><td><strong>-anno</strong></td><td>parler<strong>anno</strong></td><td>prender<strong>anno</strong></td><td>dormir<strong>anno</strong></td></tr>
+  </table>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 Verbos Irregulares no Futuro</h4>
+    <p>Muitos dos verbos mais comuns são irregulares no futuro. Eles geralmente têm uma raiz (tema) irregular, mas depois usam as mesmas desinências do futuro regular. Aqui estão os mais importantes:</p>
+    <table>
+        <tr><th>Infinitivo</th><th>Raiz do Futuro</th><th>Io (Eu)</th><th>Lui/Lei (Ele/Ela)</th></tr>
+        <tr><td><strong>Essere</strong> (ser/estar)</td><td><strong>sar-</strong></td><td><strong>sarò</strong> <button class="audio-link" onclick="playAudio('sarò')">🔊</button></td><td><strong>sarà</strong> <button class="audio-link" onclick="playAudio('sarà')">🔊</button></td></tr>
+        <tr><td><strong>Avere</strong> (ter)</td><td><strong>avr-</strong></td><td><strong>avrò</strong> <button class="audio-link" onclick="playAudio('avrò')">🔊</button></td><td><strong>avrà</strong> <button class="audio-link" onclick="playAudio('avrà')">🔊</button></td></tr>
+        <tr><td><strong>Andare</strong> (ir)</td><td><strong>andr-</strong></td><td><strong>andrò</strong> <button class="audio-link" onclick="playAudio('andrò')">🔊</button></td><td><strong>andrà</strong> <button class="audio-link" onclick="playAudio('andrà')">🔊</button></td></tr>
+        <tr><td><strong>Fare</strong> (fazer)</td><td><strong>far-</strong></td><td><strong>farò</strong> <button class="audio-link" onclick="playAudio('farò')">🔊</button></td><td><strong>farà</strong> <button class="audio-link" onclick="playAudio('farà')">🔊</button></td></tr>
+        <tr><td><strong>Potere</strong> (poder)</td><td><strong>potr-</strong></td><td><strong>potrò</strong> <button class="audio-link" onclick="playAudio('potrò')">🔊</button></td><td><strong>potrà</strong> <button class="audio-link" onclick="playAudio('potrà')">🔊</button></td></tr>
+        <tr><td><strong>Dovere</strong> (dever)</td><td><strong>dovr-</strong></td><td><strong>dovrò</strong> <button class="audio-link" onclick="playAudio('dovrò')">🔊</button></td><td><strong>dovrà</strong> <button class="audio-link" onclick="playAudio('dovrà')">🔊</button></td></tr>
+        <tr><td><strong>Volere</strong> (querer)</td><td><strong>vorr-</strong></td><td><strong>vorrò</strong> <button class="audio-link" onclick="playAudio('vorrò')">🔊</button></td><td><strong>vorrà</strong> <button class="audio-link" onclick="playAudio('vorrà')">🔊</button></td></tr>
+        <tr><td><strong>Vedere</strong> (ver)</td><td><strong>vedr-</strong></td><td><strong>vedrò</strong> <button class="audio-link" onclick="playAudio('vedrò')">🔊</button></td><td><strong>vedrà</strong> <button class="audio-link" onclick="playAudio('vedrà')">🔊</button></td></tr>
+        <tr><td><strong>Venire</strong> (vir)</td><td><strong>verr-</strong></td><td><strong>verrò</strong> <button class="audio-link" onclick="playAudio('verrò')">🔊</button></td><td><strong>verrà</strong> <button class="audio-link" onclick="playAudio('verrà')">🔊</button></td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Cosa farai quest'estate? <button class="audio-link" onclick="playAudio('Cosa farai quest\'estate?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za faˈrai kweˈsta.te/</span><br><span class="pronuncia-guia">(CÓ-za fa-RÁI ques-TÁ-te?)</span></td><td>O que você fará neste verão?</td></tr>
+    <tr><td>2. Andrò al mare con la mia famiglia. <button class="audio-link" onclick="playAudio('Andrò al mare con la mia famiglia.')">🔊</button></td><td><span class="ipa">/anˈdrɔ al ˈma.re kon la ˈmi.a faˈmiʎ.ʎa/</span><br><span class="pronuncia-guia">(An-DRÓ al MÁ-re con la MÍ-a fa-MÍ-lha)</span></td><td>Eu irei ao mar com a minha família.</td></tr>
+    <tr><td>3. Partiremo il primo di agosto. <button class="audio-link" onclick="playAudio('Partiremo il primo di agosto.')">🔊</button></td><td><span class="ipa">/par.tiˈre.mo il ˈpri.mo di aˈɡo.sto/</span><br><span class="pronuncia-guia">(Par-ti-RÊ-mo il PRÍ-mo di a-GÔS-to)</span></td><td>Nós partiremos no dia primeiro de agosto.</td></tr>
+    <tr><td>4. Dove andrete di bello? <button class="audio-link" onclick="playAudio('Dove andrete di bello?')">🔊</button></td><td><span class="ipa">/ˈdo.ve anˈdre.te di ˈbɛl.lo/</span><br><span class="pronuncia-guia">(DÔ-ve an-DRÊ-te di BÉL-lo?)</span></td><td>Para onde vocês vão de bom?</td></tr>
+    <tr><td>5. Visiteremo la Sardegna. <button class="audio-link" onclick="playAudio('Visiteremo la Sardegna.')">🔊</button></td><td><span class="ipa">/vi.zi.teˈre.mo la sarˈdeɲ.ɲa/</span><br><span class="pronuncia-guia">(Vi-zi-te-RÊ-mo la sar-DÊ-nha)</span></td><td>Nós visitaremos a Sardenha.</td></tr>
+    <tr><td>6. Sarà una vacanza fantastica! <button class="audio-link" onclick="playAudio('Sarà una vacanza fantastica!')">🔊</button></td><td><span class="ipa">/saˈra ˈu.na vaˈkan.tsa fanˈta.sti.ka/</span><br><span class="pronuncia-guia">(Sa-RÁ Ú-na va-CÁN-tsa fan-TÁS-ti-ca!)</span></td><td>Serão umas férias fantásticas!</td></tr>
+    <tr><td>7. Verrai anche tu con noi? <button class="audio-link" onclick="playAudio('Verrai anche tu con noi?')">🔊</button></td><td><span class="ipa">/verˈrai ˈaŋ.ke ˈtu kon ˈnoi/</span><br><span class="pronuncia-guia">(Ver-RÁI ÁN-ke tu con nói?)</span></td><td>Você virá também conosco?</td></tr>
+    <tr><td>8. Certo, verrò volentieri! <button class="audio-link" onclick="playAudio('Certo, verrò volentieri!')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to verˈrɔ vo.lenˈtjɛ.ri/</span><br><span class="pronuncia-guia">(TCHÉR-to, ver-RÓ vo-len-TIÉ-ri!)</span></td><td>Claro, irei com prazer!</td></tr>
+    <tr><td>9. Allora dovremo prenotare un albergo più grande. <button class="audio-link" onclick="playAudio('Allora dovremo prenotare un albergo più grande.')">🔊</button></td><td><span class="ipa">/alˈlo.ra doˈvre.mo pre.noˈta.re un alˈbɛr.ɡo ˈpju ˈɡran.de/</span><br><span class="pronuncia-guia">(Al-LÔ-ra do-VRÊ-mo pre-no-TÁ-re un al-BÉR-go piú GRÁN-de)</span></td><td>Então teremos que reservar um hotel maior.</td></tr>
+    <tr><td>10. Che tempo farà domani? <button class="audio-link" onclick="playAudio('Che tempo farà domani?')">🔊</button></td><td><span class="ipa">/ke ˈtɛm.po faˈra doˈma.ni/</span><br><span class="pronuncia-guia">(Ke TÊM-po fa-RÁ do-MÁ-ni?)</span></td><td>Como estará o tempo amanhã?</td></tr>
+    <tr><td>11. Domani pioverà. <button class="audio-link" onclick="playAudio('Domani pioverà.')">🔊</button></td><td><span class="ipa">/doˈma.ni pjo.veˈra/</span><br><span class="pronuncia-guia">(Do-MÁ-ni pio-ve-RÁ)</span></td><td>Amanhã choverá.</td></tr>
+    <tr><td>12. Speriamo che farà bel tempo. <button class="audio-link" onclick="playAudio('Speriamo che farà bel tempo.')">🔊</button></td><td><span class="ipa">/speˈrja.mo ke faˈra bɛl ˈtɛm.po/</span><br><span class="pronuncia-guia">(Spe-RIÁ-mo ke fa-RÁ bél TÊM-po)</span></td><td>Esperamos que faça bom tempo.</td></tr>
+    <tr><td>13. L'anno prossimo finirò l'università. <button class="audio-link" onclick="playAudio('L\'anno prossimo finirò l\'università.')">🔊</button></td><td><span class="ipa">/ˈlan.no ˈprɔs.si.mo fi.niˈrɔ lu.ni.ver.siˈta/</span><br><span class="pronuncia-guia">(LÁN-no PRÓS-si-mo fi-ni-RÓ lu-ni-ver-si-TÁ)</span></td><td>No próximo ano terminarei a universidade.</td></tr>
+    <tr><td>14. E poi troverò un buon lavoro. <button class="audio-link" onclick="playAudio('E poi troverò un buon lavoro.')">🔊</button></td><td><span class="ipa">/e ˈpɔi tro.veˈrɔ um bwɔn laˈvo.ro/</span><br><span class="pronuncia-guia">(E pói tro-ve-RÓ um buón la-VÔ-ro)</span></td><td>E depois encontrarei um bom trabalho.</td></tr>
+    <tr><td>15. Non ti preoccupare, andrà tutto bene. <button class="audio-link" onclick="playAudio('Non ti preoccupare, andrà tutto bene.')">🔊</button></td><td><span class="ipa">/non ti pre.ok.kuˈpa.re anˈdra ˈtut.to ˈbɛ.ne/</span><br><span class="pronuncia-guia">(Non ti pre-ok-ku-PÁ-re, an-DRÁ TÚT-to BÉ-ne)</span></td><td>Não se preocupe, tudo ficará bem.</td></tr>
+    <tr><td>16. Ti prometto che studierò di più. <button class="audio-link" onclick="playAudio('Ti prometto che studierò di più.')">🔊</button></td><td><span class="ipa">/ti proˈmet.to ke stu.djeˈrɔ di ˈpju/</span><br><span class="pronuncia-guia">(Ti pro-MÉT-to ke stu-die-RÓ di piú)</span></td><td>Te prometo que estudarei mais.</td></tr>
+    <tr><td>17. Un giorno parlerai italiano perfettamente. <button class="audio-link" onclick="playAudio('Un giorno parlerai italiano perfettamente.')">🔊</button></td><td><span class="ipa">/un ˈdʒor.no par.leˈrai i.taˈlja.no per.fet.taˈmen.te/</span><br><span class="pronuncia-guia">(Un DJÓR-no par-le-RÁI i-ta-LIÁ-no per-fet-ta-MÊN-te)</span></td><td>Um dia você falará italiano perfeitamente.</td></tr>
+    <tr><td>18. Quando avrò i soldi, comprerò una macchina nuova. <button class="audio-link" onclick="playAudio('Quando avrò i soldi, comprerò una macchina nuova.')">🔊</button></td><td><span class="ipa">/ˈkwan.do aˈvrɔ i ˈsɔl.di kom.preˈrɔ ˈu.na ˈmak.ki.na ˈnwɔ.va/</span><br><span class="pronuncia-guia">(QUÁN-do a-VRÓ i SÓL-di, com-pre-RÓ Ú-na MÁK-ki-na NUÔ-va)</span></td><td>Quando eu tiver dinheiro, comprarei um carro novo.</td></tr>
+    <tr><td>19. Vedrai che tutto si risolverà. <button class="audio-link" onclick="playAudio('Vedrai che tutto si risolverà.')">🔊</button></td><td><span class="ipa">/veˈdrai ke ˈtut.to si ri.zɔl.veˈra/</span><br><span class="pronuncia-guia">(Ve-DRÁI ke TÚT-to si ri-sol-ve-RÁ)</span></td><td>Você verá que tudo se resolverá.</td></tr>
+    <tr><td>20. Sabato prossimo organizzeremo una festa. <button class="audio-link" onclick="playAudio('Sabato prossimo organizzeremo una festa.')">🔊</button></td><td><span class="ipa">/ˈsa.ba.to ˈprɔs.si.mo or.ɡa.nid.dzeˈre.mo ˈu.na ˈfɛ.sta/</span><br><span class="pronuncia-guia">(SÁ-ba-to PRÓS-si-mo or-ga-ni-dze-RÊ-mo Ú-na FÉS-ta)</span></td><td>No próximo sábado organizaremos uma festa.</td></tr>
+    <tr><td>21. Cosa mangeremo? <button class="audio-link" onclick="playAudio('Cosa mangeremo?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za man.dʒeˈre.mo/</span><br><span class="pronuncia-guia">(CÓ-za man-dje-RÊ-mo?)</span></td><td>O que comeremos?</td></tr>
+    <tr><td>22. Cucinerò la pasta per tutti. <button class="audio-link" onclick="playAudio('Cucinerò la pasta per tutti.')">🔊</button></td><td><span class="ipa">/ku.tʃi.neˈrɔ la ˈpa.sta per ˈtut.ti/</span><br><span class="pronuncia-guia">(Cu-tchi-ne-RÓ la PÁS-ta per TÚT-ti)</span></td><td>Eu cozinharei massa para todos.</td></tr>
+    <tr><td>23. I miei figli diventeranno grandi e andranno via di casa. <button class="audio-link" onclick="playAudio('I miei figli diventeranno grandi e andranno via di casa.')">🔊</button></td><td><span class="ipa">/i ˈmjɛ.i ˈfiʎ.ʎi di.ven.teˈran.no ˈɡran.di e anˈdran.no ˈvi.a di ˈka.za/</span><br><span class="pronuncia-guia">(I miêi FÍ-lhi di-ven-te-RÁN-no GRÁN-di e an-DRÁN-no VÍ-a di KÁ-za)</span></td><td>Meus filhos crescerão e sairão de casa.</td></tr>
+    <tr><td>24. E io e mia moglie viaggeremo molto. <button class="audio-link" onclick="playAudio('E io e mia moglie viaggeremo molto.')">🔊</button></td><td><span class="ipa">/e ˈi.o e ˈmi.a ˈmoʎ.ʎe vjad.dʒeˈre.mo ˈmol.to/</span><br><span class="pronuncia-guia">(E Í-o e MÍ-a MÔ-lhe via-dje-RÊ-mo MÓL-to)</span></td><td>E eu e minha esposa viajaremos muito.</td></tr>
+    <tr><td>25. Non lo dimenticherò mai. <button class="audio-link" onclick="playAudio('Non lo dimenticherò mai.')">🔊</button></td><td><span class="ipa">/non lo di.men.ti.keˈrɔ ˈmai/</span><br><span class="pronuncia-guia">(Non lo di-men-ti-ke-RÓ mái)</span></td><td>Eu nunca o esquecerei.</td></tr>
+    <tr><td>26. Quando tornerai in Brasile? <button class="audio-link" onclick="playAudio('Quando tornerai in Brasile?')">🔊</button></td><td><span class="ipa">/ˈkwan.do tor.neˈrai in braˈzi.le/</span><br><span class="pronuncia-guia">(QUÁN-do tor-ne-RÁI in bra-ZÍ-le?)</span></td><td>Quando você voltará ao Brasil?</td></tr>
+    <tr><td>27. Penso che tornerò l'anno prossimo. <button class="audio-link" onclick="playAudio('Penso che tornerò l\'anno prossimo.')">🔊</button></td><td><span class="ipa">/ˈpɛn.so ke tor.neˈrɔ ˈlan.no ˈprɔs.si.mo/</span><br><span class="pronuncia-guia">(PÊN-so ke tor-ne-RÓ LÁN-no PRÓS-si-mo)</span></td><td>Acho que voltarei no próximo ano.</td></tr>
+    <tr><td>28. Domani ci sarà il sole. <button class="audio-link" onclick="playAudio('Domani ci sarà il sole.')">🔊</button></td><td><span class="ipa">/doˈma.ni tʃi saˈra il ˈso.le/</span><br><span class="pronuncia-guia">(Do-MÁ-ni tchi sa-RÁ il SÔ-le)</span></td><td>Amanhã fará (haverá) sol.</td></tr>
+    <tr><td>29. Il mese prossimo mi trasferirò. <button class="audio-link" onclick="playAudio('Il mese prossimo mi trasferirò.')">🔊</button></td><td><span class="ipa">/il ˈme.ze ˈprɔs.si.mo mi tra.sfe.riˈrɔ/</span><br><span class="pronuncia-guia">(Il MÊ-ze PRÓS-si-mo mi tras-fe-ri-RÓ)</span></td><td>No próximo mês eu vou me mudar.</td></tr>
+    <tr><td>30. E cercherò una casa più grande. <button class="audio-link" onclick="playAudio('E cercherò una casa più grande.')">🔊</button></td><td><span class="ipa">/e tʃer.keˈrɔ ˈu.na ˈka.za ˈpju ˈɡran.de/</span><br><span class="pronuncia-guia">(E tcher-ke-RÓ Ú-na KÁ-za piú GRÁN-de)</span></td><td>E procurarei uma casa maior.</td></tr>
+    <tr><td>31. Se avrò tempo, ti chiamerò. <button class="audio-link" onclick="playAudio('Se avrò tempo, ti chiamerò.')">🔊</button></td><td><span class="ipa">/se aˈvrɔ ˈtɛm.po ti kja.meˈrɔ/</span><br><span class="pronuncia-guia">(Se a-VRÓ TÊM-po, ti kia-me-RÓ)</span></td><td>Se eu tiver tempo, te ligarei.</td></tr>
+    <tr><td>32. Cosa dirai ai tuoi genitori? <button class="audio-link" onclick="playAudio('Cosa dirai ai tuoi genitori?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za diˈrai ai ˈtwɔ.i dʒe.niˈto.ri/</span><br><span class="pronuncia-guia">(CÓ-za di-RÁI ái tuói dje-ni-TÔ-ri?)</span></td><td>O que você dirá aos seus pais?</td></tr>
+    <tr><td>33. Dirò la verità. <button class="audio-link" onclick="playAudio('Dirò la verità.')">🔊</button></td><td><span class="ipa">/diˈrɔ la ve.riˈta/</span><br><span class="pronuncia-guia">(Di-RÓ la ve-ri-TÁ)</span></td><td>Direi a verdade.</td></tr>
+    <tr><td>34. Dopo questo corso, parleremo bene l'italiano. <button class="audio-link" onclick="playAudio('Dopo questo corso, parleremo bene l\'italiano.')">🔊</button></td><td><span class="ipa">/ˈdɔ.po ˈkwe.sto ˈkor.so par.leˈre.mo ˈbɛ.ne li.taˈlja.no/</span><br><span class="pronuncia-guia">(DÔ-po QUÊS-to CÓR-so, par-le-RÊ-mo BÉ-ne li-ta-LIÁ-no)</span></td><td>Depois deste curso, falaremos bem italiano.</td></tr>
+    <tr><td>35. Non lo farò mai più, promesso. <button class="audio-link" onclick="playAudio('Non lo farò mai più, promesso.')">🔊</button></td><td><span class="ipa">/non lo faˈrɔ ˈmai ˈpju proˈmes.so/</span><br><span class="pronuncia-guia">(Non lo fa-RÓ mái piú, pro-MÉS-so)</span></td><td>Nunca mais farei isso, prometido.</td></tr>
+    <tr><td>36. Sabato sera vedremo la partita. <button class="audio-link" onclick="playAudio('Sabato sera vedremo la partita.')">🔊</button></td><td><span class="ipa">/ˈsa.ba.to ˈse.ra veˈdre.mo la parˈti.ta/</span><br><span class="pronuncia-guia">(SÁ-ba-to SÊ-ra ve-DRÊ-mo la par-TÍ-ta)</span></td><td>Sábado à noite veremos o jogo.</td></tr>
+    <tr><td>37. E sicuramente la nostra squadra vincerà! <button class="audio-link" onclick="playAudio('E sicuramente la nostra squadra vincerà!')">🔊</button></td><td><span class="ipa">/e si.ku.raˈmen.te la ˈnɔ.stra ˈskwa.dra vin.tʃeˈra/</span><br><span class="pronuncia-guia">(E si-cu-ra-MÊN-te la NÓS-tra SKUÁ-dra vin-tche-RÁ!)</span></td><td>E certamente nosso time vencerá!</td></tr>
+    <tr><td>38. L'anno prossimo avrò 30 anni. <button class="audio-link" onclick="playAudio('L\'anno prossimo avrò 30 anni.')">🔊</button></td><td><span class="ipa">/ˈlan.no ˈprɔs.si.mo aˈvrɔ ˈtren.ta ˈan.ni/</span><br><span class="pronuncia-guia">(LÁN-no PRÓS-si-mo a-VRÓ TRÊN-ta ÁN-ni)</span></td><td>No próximo ano farei (terei) 30 anos.</td></tr>
+    <tr><td>39. Che cosa gli regalerete per il suo compleanno? <button class="audio-link" onclick="playAudio('Che cosa gli regalerete per il suo compleanno?')">🔊</button></td><td><span class="ipa">/ke ˈkɔ.za ʎi re.ɡa.leˈre.te per il ˈsu.o kom.pleˈan.no/</span><br><span class="pronuncia-guia">(Ke CÓ-za lhi re-ga-le-RÊ-te per il SÚ-o com-ple-ÁN-no?)</span></td><td>O que vocês darão a ele de presente no aniversário dele?</td></tr>
+    <tr><td>40. Gli regaleremo un libro. <button class="audio-link" onclick="playAudio('Gli regaleremo un libro.')">🔊</button></td><td><span class="ipa">/ʎi re.ɡa.leˈre.mo un ˈli.bro/</span><br><span class="pronuncia-guia">(Lhi re-ga-le-RÊ-mo un LÍ-bro)</span></td><td>Daremos a ele um livro.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Rito di Ferragosto</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Quando un italiano pensa alle vacanze estive, una data è più importante di tutte le altre: il 15 agosto, giorno di Ferragosto. Questa festa ha origini antichissime, addirittura ai tempi dell'Impero Romano. Oggi è il culmine dell'estate, il giorno in cui quasi tutta l'Italia si ferma. Le grandi città si svuotano e tutti vanno al mare o in montagna. È tradizione organizzare una grande grigliata con gli amici o un "pranzo di Ferragosto" in famiglia che durerà per ore. La domanda "Cosa farai a Ferragosto?" inizia a circolare già da giugno. Se sarai in Italia durante questo periodo, vedrai spiagge affollatissime e sentirai un'atmosfera di festa ovunque. Sarà un'esperienza indimenticabile, ma preparati: non troverai molti negozi aperti! Tutti avranno un solo piano: rilassarsi e divertirsi.
+</p>
+<p><strong>Pergunta:</strong> O que a maioria dos italianos faz durante o Ferragosto?</p>
+<ol type="A">
+  <li>Lavora di più per guadagnare extra.</li>
+  <li>Rimane nelle grandi città per approfittare della tranquillità.</li>
+  <li>Va al mare o in montagna per festeggiare con pranzi e grigliate.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Conjugue o verbo no futuro: "Domani (io/mangiare) _________ la pizza."</li>
+    <li>Complete a frase com o futuro do verbo irregular: "Noi (essere) _________ sempre amici."</li>
+    <li>Conjugue o verbo no futuro: "Cosa (tu/fare) _________ domani?"</li>
+    <li>Traduza para o italiano: "Eles virão para a festa."</li>
+    <li>Complete a frase com o futuro do verbo irregular: "L'anno prossimo (io/avere) _________ una nuova macchina."</li>
+    <li>Conjugue o verbo no futuro: "Voi (partire) _________ la prossima settimana?"</li>
+    <li>Traduza para o italiano: "Ela não virá."</li>
+    <li>Complete a frase com o futuro do verbo irregular: "Non so se (noi/potere) _________ venire."</li>
+    <li>Conjugue o verbo no futuro: "I miei genitori (tornare) _________ presto."</li>
+    <li>Traduza para o italiano: "Você verá que será fácil."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Acento no Futuro (`-ò` e `-à`)</h4>
+  <p>Duas das terminações mais comuns no futuro simples, na primeira pessoa (<em>io</em>) e na terceira pessoa (<em>lui/lei</em>), levam um acento gráfico: <strong>-ò</strong> e <strong>-à</strong>. É absolutamente essencial pronunciar este acento!</p>
+  <p>Ele indica que a ênfase (o acento tônico) da palavra está na última vogal. Isso muda completamente a melodia da palavra e da frase.</p>
+  <ul>
+    <li>Não diga "parlero", mas sim <strong>parlerò</strong> (par-le-RÓ).</li>
+    <li>Não diga "parlera", mas sim <strong>parlerà</strong> (par-le-RÁ).</li>
+  </ul>
+   <p>A mesma coisa acontece com todos os verbos no futuro nessas duas pessoas: <em>andr<strong>ò</strong>, andr<strong>à</strong></em>; <em>far<strong>ò</strong>, far<strong>à</strong></em>; <em>sar<strong>ò</strong>, sar<strong>à</strong></em>. Pratique dar essa ênfase final para soar muito mais natural.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Ferragosto e le Ferie</h4>
+  <p>Como vimos no texto, <strong>Ferragosto</strong> (15 de agosto) é o ponto alto do verão italiano. A tradição de "fechar para férias" é muito forte. Muitas empresas, fábricas e lojas fecham por uma ou duas semanas em torno desta data. É o período conhecido como "le ferie d'agosto". Tentar resolver questões burocráticas ou encontrar certas lojas abertas em agosto pode ser um desafio. Essa pausa coletiva reflete a importância que a cultura italiana dá ao descanso e às férias em família. Não é visto como uma ineficiência, mas como um direito e um momento essencial para recarregar as energias antes de recomeçar o ciclo de trabalho em setembro.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O <strong>Futuro Semplice</strong> é usado para falar de planos, previsões e promessas.</li>
+  <li>A formação regular envolve remover a terminação do infinitivo e adicionar as desinências: <strong>-ò, -ai, -à, -emo, -ete, -anno</strong>.</li>
+  <li>Lembre-se da regra dos verbos em -ARE: a raiz muda para <strong>-er-</strong> (<em>parl<strong>er</strong>ò</em>).</li>
+  <li>Muitos verbos essenciais são <strong>irregulares</strong> no futuro (<em>sarò, avrò, farò, andrò, potrò, dovrò, vorrò, verrò, vedrò</em>).</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Faça uma pequena "previsão do tempo" para o seu próximo fim de semana. Escreva 3 frases usando o futuro simples. Na primeira, diga como estará o tempo. Na segunda, diga o que você fará se o tempo estiver bom. Na terceira, diga o que você fará se chover. Exemplo: <em>"Sabato ci sarà il sole. Se farà bel tempo, andrò al parco. Se pioverà, vedrò un film a casa."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>C</strong> (Va al mare o in montagna per festeggiare con pranzi e grigliate.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>mangerò</li>
+    <li>saremo</li>
+    <li>farai</li>
+    <li>Loro verranno alla festa.</li>
+    <li>avrò</li>
+    <li>partirete</li>
+    <li>Lei non verrà.</li>
+    <li>potremo</li>
+    <li>torneranno</li>
+    <li>Vedrai che sarà facile.</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
